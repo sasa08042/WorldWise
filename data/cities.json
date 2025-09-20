@@ -1,0 +1,52 @@
+{
+  "cities": [
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2027-10-31T15:59:59.138Z",
+      "notes": "My favorite city so far!",
+      "position": {
+        "lat": 38.727881642324164,
+        "lng": -9.140900099907554
+      },
+      "id": 73930385
+    },
+    {
+      "cityName": "Zhenjiang",
+      "country": "China",
+      "emoji": "🇨🇳",
+      "date": "2025-09-20T09:13:03.738Z",
+      "notes": "school",
+      "position": {
+        "lat": "32.202052802953474",
+        "lng": "119.51013565063478"
+      },
+      "id": 98443198
+    },
+    {
+      "cityName": "Tokyo",
+      "country": "Japan",
+      "emoji": "🇯🇵",
+      "date": "2025-09-09T09:14:39.000Z",
+      "notes": "nipong",
+      "position": {
+        "lat": "35.69745580725804",
+        "lng": "139.77905273437503"
+      },
+      "id": 98443199
+    },
+    {
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-09-20T10:01:24.748Z",
+      "notes": "",
+      "position": {
+        "lat": "39.98645910523748",
+        "lng": "-0.04222869873046876"
+      },
+      "id": 98443200
+    }
+  ]
+}
